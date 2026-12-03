@@ -189,7 +189,7 @@
 
 <a name="四快雷go"></a>
 
-### 四、快雷GO (纯净度不错) [历史表现](#history-kuaileigo)
+### 四、快雷GO (纯净度不错，目前不稳定) [历史表现](#history-kuaileigo)
 
 
 **评价：**
