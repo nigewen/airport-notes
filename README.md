@@ -2,7 +2,7 @@
 
 最近更新 2026.12.16。
 
-之前用VPN，不会用机场工具的可以看这个教程：https://github.com/nigewen/jichangshiyong （代理工具下载、订阅导入、开启代理，一步步来）
+之前用VPN，不会用机场工具的可以看这个教程：[机场使用入门教程](https://github.com/nigewen/jichangshiyong)（代理工具下载、订阅导入、开启代理，一步步来）
 
 **版权声明**：本文为原创实测记录，首发于本仓库，未经许可不得转载、商用。详见文末「版权声明」与 [LICENSE](./LICENSE)。
 
